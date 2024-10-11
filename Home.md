@@ -1,0 +1,1 @@
+Dette depotet er øvinger som er gjort i emnet Programmering 1 
